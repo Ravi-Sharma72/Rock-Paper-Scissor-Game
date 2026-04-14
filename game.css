@@ -1,0 +1,28 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  color: white;
+  background-color: #333;
+}
+h4 {
+  font-size: 30px;
+}
+img {
+  width: 90px;
+  border-radius: 90px;
+}
+button {
+  background: #b4e611;
+  margin: 5px;
+  border: none;
+  border-radius: 50px;
+  padding: 10px 15px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.js-result,
+.js-moves,
+.js-score {
+  margin-top: 15px;
+  font-size: 18px;
+}

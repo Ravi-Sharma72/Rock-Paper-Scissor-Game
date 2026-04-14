@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="game.css" />
+    <title>Rock Paper Scissors</title>
+  </head>
+  <body>
+    <h4>Rock Paper Scissors Game</h4>
+    <button class="js-rock-button">
+      <img
+        src="https://toppng.com/uploads/preview/rock-paper-scissors-circle-11562962494dqcjusyikw.png"
+        alt="rock.emoji"
+      />
+    </button>
+    <button class="js-paper-button">
+      <img
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRRLit7r5NohVFCe38GaOdvlNlkqAMWPKR6A&s"
+        alt="paper.emoji"
+      />
+    </button>
+    <button class="js-scissors-button">
+      <img
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMxQFrDc0xUHlMpvBbDrpWtyYl9D7LQLmvgO5c3m_pFA&s"
+        alt="scissor.emoji"
+      />
+    </button>
+    <p class="js-result"></p>
+    <p class="js-moves"></p>
+    <p class="js-score"></p>
+
+    <button
+      onclick="
+        score.wins = 0;
+        score.lose = 0;
+        score.ties = 0;
+        localStorage.removeItem('score');
+        updateScoreDisplay();
+      "
+    >
+      Reset Score
+    </button>
+
+    <button onclick="autoPlayGame()" class="autoPlay-button">Auto Play</button>
+
+    <script src="./game.js"></script>
+  </body>
+</html>
